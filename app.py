@@ -241,7 +241,7 @@ st.info(
 st.divider()
 
 st.caption(
-    "AmanAI Lab | Agentic AI Research Assistant | "
+    "Onkar Yadav | Agentic AI Research Assistant | "
     "Built with Python, LangGraph, Groq, FastAPI, "
     "Streamlit, and LangSmith"
 )
